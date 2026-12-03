@@ -19,10 +19,6 @@ min_language_version: '2'
 comments:
   - ''
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: UploadPath
     description: Path to drop dll (C:\Users\Administrator\Desktop).
     required: false

@@ -20,10 +20,6 @@ min_language_version: '2'
 comments:
   - https://github.com/mattifestation/PowerSploit/blob/master/CodeExecution/Invoke-DllInjection.ps1
 options:
-  - name: Agent
-    description: Agent to run module on.
-    required: true
-    value: ''
   - name: ProcessID
     description: Process ID of the process you want to inject a Dll into.
     required: true
