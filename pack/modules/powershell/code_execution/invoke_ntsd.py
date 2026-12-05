@@ -26,17 +26,17 @@ class Module:
             # not a valid listener, return nothing for the script
             raise ModuleValidationException(f"[!] Invalid listener: {listener_name}")
 
-        multi_launcher = context.main_menu.stagertemplatesv2.new_instance(
-            "multi_launcher"
+        launcher = context.main_menu.stagergenv2.generate_launcher(
+            params["Listener"],
+            language="powershell",
+            encode=True,
+            obfuscate=params["Obfuscate"],
+            obfuscation_command=params["ObfuscateCommand"],
+            user_agent=params["UserAgent"],
+            proxy=params["Proxy"],
+            proxy_creds=params["ProxyCreds"],
+            bypasses=params["Bypasses"],
         )
-        multi_launcher.options["Listener"]["Value"] = params["Listener"]
-        multi_launcher.options["UserAgent"]["Value"] = params["UserAgent"]
-        multi_launcher.options["Proxy"]["Value"] = params["Proxy"]
-        multi_launcher.options["ProxyCreds"]["Value"] = params["ProxyCreds"]
-        multi_launcher.options["Obfuscate"]["Value"] = params["Obfuscate"]
-        multi_launcher.options["ObfuscateCommand"]["Value"] = params["ObfuscateCommand"]
-        multi_launcher.options["Bypasses"]["Value"] = params["Bypasses"]
-        launcher = multi_launcher.generate()
 
         if launcher == "":
             raise ModuleValidationException("Error in launcher generation.")
