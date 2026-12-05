@@ -38,7 +38,7 @@ class Module:
             bypasses=params["Bypasses"],
         )
 
-        if launcher == "":
+        if not launcher:
             raise ModuleValidationException("Error in launcher generation.")
 
         launcher = launcher.split(" ")[-1]
