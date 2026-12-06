@@ -9,7 +9,11 @@ option, major for a removed or renamed module or a removed option.
 
 ### Changed
 
-- `invoke_ntsd` builds its launcher with `stagergenv2.generate_launcher` instead of instantiating the core `multi_launcher` stager template; the output is unchanged. Needed so core can rename the stager templates.
+- `invoke_ntsd` builds its launcher with `stagergenv2.generate_launcher` instead of instantiating the core `multi_launcher` stager template; the generated launcher is unchanged. A failed generation now raises `ModuleValidationException` (the template raised `StagerGenerationException`). Needed so core can rename the stager templates.
+
+### Removed
+
+- The redundant `Agent` option from the module YAMLs (#3). The server injects it at task-creation time, so module usage does not change.
 
 ## [1.0.0]
 
