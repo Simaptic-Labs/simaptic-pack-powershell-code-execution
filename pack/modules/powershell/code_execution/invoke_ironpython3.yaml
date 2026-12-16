@@ -21,7 +21,7 @@ opsec_safe: true
 language: powershell
 min_language_version: '2'
 comments:
-  - https://github.com/BC-SECURITY/OffensiveDLR
+  - https://github.com/Simaptic-Labs/OffensiveDLR
   - https://github.com/byt3bl33d3r/OffensiveDLR
 options:
   - name: ipyscript

@@ -29,7 +29,7 @@ function Invoke-ClearScript
     .LINK
 
         https://github.com/byt3bl33d3r/OffensiveDLR
-        https://github.com/BC-SECURITY/OffensiveDLR
+        https://github.com/Simaptic-Labs/OffensiveDLR
 #>
 
     [CmdletBinding()]

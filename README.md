@@ -1,4 +1,4 @@
-# empire-pack-powershell-code-execution
+# simaptic-pack-powershell-code-execution
 
 PowerShell code execution modules
 

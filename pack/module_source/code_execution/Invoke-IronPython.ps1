@@ -43,7 +43,7 @@ nSGVsbG8gV29ybGQnDQoNCmZvcm0gPSBIZWxsb1dvcmxkRm9ybSgpDQpBcHBsaWNhdGlvbi5SdW4oZm9
     .LINK
 
         https://github.com/byt3bl33d3r/OffensiveDLR
-        https://github.com/BC-SECURITY/OffensiveDLR
+        https://github.com/Simaptic-Labs/OffensiveDLR
 #>
 
     [CmdletBinding()]

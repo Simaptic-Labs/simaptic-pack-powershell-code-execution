@@ -21,7 +21,7 @@ language: powershell
 min_language_version: '2'
 comments:
   - https://github.com/byt3bl33d3r/OffensiveDLR
-  - https://github.com/BC-SECURITY/OffensiveDLR
+  - https://github.com/Simaptic-Labs/OffensiveDLR
 options:
   - name: BooSource
     description: Base64 encoded boolang code
